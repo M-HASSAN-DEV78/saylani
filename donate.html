@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani Welfare - Header Only</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for the brand color and font */
+        :root {
+            --saylani-green: #22a348; /* Signature Saylani green */
+            --saylani-blue: #3b82f6; /* Tailwind blue-500 for buttons */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7; /* Light background */
+        }
+        .text-saylani-green { color: var(--saylani-green); }
+        .bg-saylani-green { background-color: var(--saylani-green); }
+        /* Slightly darker green for hover effect */
+        .hover-saylani-green:hover { background-color: #1e8f3f; }
+
+        /* Custom Blue Button Styles for Sponsor/Donate */
+        .bg-saylani-blue { background-color: var(--saylani-blue); }
+        .hover-saylani-blue:hover { background-color: #285fd4; } /* Tailwind blue-600 */
+    </style>
+     <style>
+        /* Custom styles for the brand color and font */
+        :root {
+            --saylani-green: #22a348; /* Signature Saylani green */
+            --saylani-blue: #3b82f6; /* Tailwind blue-500 for secondary elements */
+            --saylani-dark-blue: #1c508f; /* A darker, rich blue for the background */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            background-color: #f7f7f7; 
+        }
+
+        /* Custom SVG for the wavy blue background, embedded as base64 */
+        .wavy-background {
+            background-color: var(--saylani-dark-blue);
+            background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDQwIDMyMCI+CiAgPGVsbGlwc2UgY3g9IjE3My44NSIgY3k9IjExOC41IiByeD0iNjUuMDgiIHJ5PSI1Mi41IiBmaWxsPSJyZ2JhKDIsIDEwMSwgMTY4LCAwLjIpIi8+CiAgPGVsbGlwc2UgY3g9IjUwMC44NSIgY3k9IjEwMC41IiByeD0iNjUuMDgiIHJ5PSI1Mi41IiBmaWxsPSJyZ2JhKDIsIDEwMSwgMTY4LCAwLjIpIi8+CiAgPGVsbGlwc2UgY3g9IjgwMC44NSIgY3k9IjEzMC41IiByeD0iNjUuMDgiIHJ5PSI1Mi41IiBmaWxsPSJyZ2JhKDIsIDEwMSwgMTY4LCAwLjIpIi8+CiAgPHBhdGggZmlsbD0iI2Y3ZjdmNyIgZmlsbC1vcGFjaXR5PSIuMSIgaWQ9InBhdGgyIiBkPSJNMCwgMzIwIEw2NjcuOTc1OCwzMjAuOTI3NSBDOTAzLjY3NjUsMzIwLjkzMzEgIDE0NDAsMTIwLjk3OTEgMTQ0MCw2MS4wNTIgQzE0NDAsMjguNjY4OSAxMDI4LjkxOTUsMjEuMjY5MiA2NjcuOTc1OCw2MS4wNTIgQzMyNS45NDgzLDYwLjczODUgMCw2MS4yNDY3IDAsNjEuNjY1MSBMMCwgMzIwIEwwLDMyMCBaIi8+Cjwvc3ZnPg==");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center bottom;
+        }
+
+        /* Custom icon styling for two-tone effect */
+        .icon-wrapper {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: white;
+            border: 3px solid;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+        .icon-wrapper-green {
+            border-color: var(--saylani-green);
+        }
+        .icon-wrapper-blue {
+            border-color: var(--saylani-blue);
+        }
+        .icon-svg {
+            width: 50px;
+            height: 50px;
+        }
+        .text-saylani-green-strong { color: var(--saylani-green); }
+        .text-saylani-blue-strong { color: var(--saylani-blue); }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation - This is the only section included -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <div class="text-3xl font-extrabold text-saylani-green">
+               
+    <img src="/logo.png" alt="Saylani Welfare" width="200" height="100">
+
+
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-6">
+                    <a href="/index.html" class="text-gray-600 hover:text-saylani-green font-semibold transition duration-150 whitespace-nowrap">Home</a>
+                    <a href="/about.html" class="text-gray-600 hover:text-saylani-green font-semibold transition duration-150 whitespace-nowrap">About</a>
+                    <a href="/servis.html" class="text-gray-600 hover:text-saylani-green font-semibold transition duration-150 whitespace-nowrap">Services</a>
+                    <a href="/project.html" class="text-gray-600 hover:text-saylani-green font-semibold transition duration-150 whitespace-nowrap">Projects</a>
+                    <a href="/donate.html" class="text-gray-600 hover:text-saylani-green font-semibold transition duration-150 whitespace-nowrap">Donor Details</a>
+                    <a href="/contact.html" class="text-gray-600 hover:text-saylani-green font-semibold transition duration-150 whitespace-nowrap">Contact Us</a>
+
+        
+                   <a href="/sponcer.html " <button class="bg-saylani-blue text-white px-4 py-2 full font-bold hover-saylani-blue transition duration-300 shadow-lg whitespace-nowrap">BE A SPONSOR</button></a>
+                 <a href="/donate.html "    <button class="bg-saylani-blue text-white px-4 py-2 full font-bold hover-saylani-blue transition duration-300 shadow-lg whitespace-nowrap">DONATE NOW</button></a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-700 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <nav class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-saylani-green">Home</a>
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-saylani-green">About</a>
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-saylani-green">Services</a>
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-saylani-green">Projects</a>
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-saylani-green">Donor Details</a>
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-saylani-green">Contact Us</a>
+                
+                <button class="w-full bg-saylani-blue text-white px-3 py-2 mt-2 rounded-md font-medium hover-saylani-blue">BE A SPONSOR</button>
+                <button class="w-full bg-saylani-blue text-white px-3 py-2 rounded-md font-medium hover-saylani-blue">DONATE NOW</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            // Mobile menu toggle
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="wavy-background py-16 md:py-24 text-white">
+        <div class="container mx-auto px-4">
+            
+            <!-- Flex/Grid container for the four statistics -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center justify-items-center">
+
+                <!-- Stat Card 1: Food (Green-bordered Icon) -->
+                <div class="flex flex-col items-center space-y-3">
+                    <div class="icon-wrapper icon-wrapper-green">
+                        <!-- SVG Icon Placeholder: Food/Dining -->
+                        <svg class="icon-svg text-saylani-green-strong" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2-3-.895-3-2 1.343-2 3-2zM9 16h6m-6 0v1a3 3 0 003 3h0a3 3 0 003-3v-1M6 10h12"/>
+                        </svg>
+                    </div>
+                    <p class="text-3xl font-extrabold mt-4">300,000</p>
+                    <p class="text-lg font-semibold">(Daily)</p>
+                    <p class="text-lg">Food</p>
+                </div>
+
+                <!-- Stat Card 2: Family Adoption (Green-bordered Icon) -->
+                <div class="flex flex-col items-center space-y-3">
+                    <div class="icon-wrapper icon-wrapper-green">
+                        <!-- SVG Icon Placeholder: Family/Adoption -->
+                        <svg class="icon-svg text-saylani-green-strong" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1"/>
+                        </svg>
+                    </div>
+                    <p class="text-3xl font-extrabold mt-4">20,000</p>
+                    <p class="text-lg font-semibold">(Monthly)</p>
+                    <p class="text-lg">Family Adoption</p>
+                </div>
+
+                <!-- Stat Card 3: Education (Blue-bordered Icon) -->
+                <div class="flex flex-col items-center space-y-3">
+                    <div class="icon-wrapper icon-wrapper-blue">
+                        <!-- SVG Icon Placeholder: Education/Graduation Cap -->
+                        <svg class="icon-svg text-saylani-blue-strong" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10l-3 3 6 6 6-6-3-3"/>
+                        </svg>
+                    </div>
+                    <p class="text-3xl font-extrabold mt-4">25,000</p>
+                    <p class="text-lg font-semibold">(Monthly)</p>
+                    <p class="text-lg">Education</p>
+                </div>
+
+                <!-- Stat Card 4: Medical (Green-bordered Icon) -->
+                <div class="flex flex-col items-center space-y-3">
+                    <div class="icon-wrapper icon-wrapper-green">
+                        <!-- SVG Icon Placeholder: Medical/Stethoscope -->
+                        <svg class="icon-svg text-saylani-green-strong" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                    <p class="text-3xl font-extrabold mt-4">125,000</p>
+                    <p class="text-lg font-semibold">(Monthly)</p>
+                    <p class="text-lg">Medical</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <footer class="bg-gray-800 text-gray-300 pt-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-10 pb-10">
+
+                <!-- Column 1: Logo, Socials, Apps -->
+                <div class="space-y-4">
+                    <!-- Placeholder for Logo (Saylani text) -->
+                    <div class="flex items-center space-x-2">
+                        <!-- Green Symbol Placeholder -->
+                        <div class="w-10 h-10 bg-saylani-green rounded-full flex items-center justify-center text-xl font-extrabold text-white">S</div>
+                        <span class="text-3xl font-extrabold text-saylani-green">سيلاني</span>
+                    </div>
+
+                    <!-- Social Media Icons (F, X, YouTube, WhatsApp) -->
+                    <div class="flex space-x-2">
+                        <!-- Facebook -->
+                        <a href="#" class="w-8 h-8 rounded-full flex items-center justify-center bg-blue-700 text-white text-lg hover:opacity-80 transition duration-300 shadow-md">F</a>
+                        <!-- X/Twitter -->
+                        <a href="#" class="w-8 h-8 rounded-full flex items-center justify-center bg-black text-white text-lg hover:opacity-80 transition duration-300 shadow-md">X</a>
+                        <!-- YouTube -->
+                        <a href="#" class="w-8 h-8 rounded-full flex items-center justify-center bg-red-600 text-white text-lg hover:opacity-80 transition duration-300 shadow-md">Y</a> 
+                        <!-- WhatsApp -->
+                        <a href="#" class="w-8 h-8 rounded-full flex items-center justify-center bg-green-500 text-white text-lg hover:opacity-80 transition duration-300 shadow-md">W</a>
+                    </div>
+
+                    <!-- DMCA Protected Placeholder -->
+                    <div class="pt-2">
+                        <img src="https://placehold.co/120x30/4b5563/ffffff?text=DMCA+PROTECTED" alt="DMCA Protected" class="rounded">
+                    </div>
+
+                    <!-- App Store Links -->
+                    <div class="space-y-2 pt-4">
+                      <a href="https://apps.apple.com/by/developer/saylani-welfare/id1404988151">  <img src="https://placehold.co/150x45/000000/ffffff?text=Download+on+App+Store" alt="Download on App Store" class="rounded-lg"></a>
+                       <a href="https://play.google.com/store/apps/details?id=com.saylani.app&hl=en"></a> <img src="https://placehold.co/150x45/000000/ffffff?text=GET+IT+ON+Google+Play" alt="Get it on Google Play" class="rounded-lg"> </a>
+                    </div>
+                </div>
+
+                <!-- Column 2: About -->
+                <div>
+                    <h4 class="text-xl font-bold text-white mb-4">About</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-saylani-green transition duration-200">Introduction</a></li>
+                        <li><a href="#" class="hover:text-saylani-green transition duration-200">Chairman Message</a></li>
+                        <li><a href="#" class="hover:text-saylani-green transition duration-200">Annual Report</a></li>
+                        <li><a href="#" class="hover:text-saylani-green transition duration-200">Bank Details</a></li>
+                        <li><a href="#" class="hover:text-saylani-green transition duration-200">Terms and Conditions</a></li>
+                        <li><a href="#" class="hover:text-saylani-green transition duration-200">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Explore -->
+                <div>
+                    <h4 class="text-xl font-bold text-white mb-4">Explore</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-saylani-green transition duration-200">News</a></li>
+                        <li><a href="#" class="hover:text-saylani-green transition duration-200">Media</a></li>
+                        <li><a href="#" class="hover:text-saylani-green transition duration-200">Contact</a></li>
+                        <li><a href="#" class="hover:text-saylani-green transition duration-200">Donations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact -->
+                <div>
+                    <h4 class="text-xl font-bold text-white mb-4">Contact</h4>
+                    <address class="space-y-2 text-sm not-italic">
+                        <p class="text-white">Email: <a href="mailto:info@saylaniwelfare.com" class="hover:text-saylani-green transition duration-200">info@saylaniwelfare.com</a></p>
+                        <p>A-25, Bahadurabad Chowrangi Karachi, Pakistan</p>
+                        <p>UAN: +92-21-111729526</p>
+                        <p>CELL: +92-311-11729526</p>
+                        <p>USA NO (+33)3732370</p>
+                        <p>UK NO (+44)115 970 6256</p>
+                        <p class="pt-2">For Istikhara <a href="/contact.html" class="text-saylani-green hover:text-white transition duration-200 font-semibold">Contact</a></p>
+                    </address>
+                </div>
+            </div>
+
+            <!-- Bottom Section: ACCA & Payment Partner -->
+            <div class="flex flex-col md:flex-row justify-center items-center pt-8 pb-12 space-y-6 md:space-y-0 md:space-x-16 text-center">
+                
+                <!-- ACCA Badge -->
+                <div class="flex flex-col items-center">
+                    <img src="https://placehold.co/80x80/22a348/ffffff?text=ACCA" alt="ACCA Approved Employer" class="mb-2 rounded-lg">
+                    <p class="text-xs text-gray-400">Trainee Development - Gold</p>
+                </div>
+
+                <!-- UBL Pay -->
+                <div class="flex flex-col items-center">
+                     <img src="https://placehold.co/120x40/3b82f6/ffffff?text=UBL+PAY" alt="UBL Pay" class="rounded-lg">
+                    <p class="text-sm text-gray-400 mb-2">Our payment partner</p>
+                   
+                </div>
+            </div>
+
+            <!-- Simple Copyright Row (Not in screenshot, but completing the structure) -->
+            <div class="text-center py-3 text-xs text-gray-500 border-t border-gray-700">
+                &copy; <span id="current-year">2025</span> Saylani Welfare International Trust. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script to set the current year -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+        });
+    </script>
+
+
+
+</body>
+</html>
